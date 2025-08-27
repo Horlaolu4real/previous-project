@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+.header {
+  background-color: royalblue;
+  height: 50px;
+  font-size: 32px;
+  color: blue;
+}
+.todoForm {
+  width: 100%;
+  max-width: 100%;
+  margin-top: 20px;
+
+}
+
+.input {
+  width: 100%;
+  outline: none;
+  border: none;
+  border-bottom: 3px solid whitesmoke;
+  font-size: 25px;
+  text-align: center;
+  height: 50px;
+}
+.btn {
+  width: 100%;
+  border: none;
+  background-color: tomato;
+  height: 50px;
+  font-size: 18px;
+  color: #fff;
+  margin: 20px 0px 0px 0px;
+}
+
+.todoContainer {
+  margin: auto;
+  border: 2px solid whitesmoke;
+  padding: 20px;
+  margin-top: 20px;
+}
+.todoHeader {
+  color: blue;
+}
+
+.deleteBtn {
+  text-align: center;
+  border: none;
+  height: 50px;
+  background-color: tomato;
+  color: #fff;
+  width: 100px;
+  border-radius: 5px;
+}
